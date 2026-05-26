@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 160" role="img" aria-label="HBL Player logo">
+  <defs>
+    <linearGradient id="logo-bg" x1="12" y1="8" x2="140" y2="152" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#202020"/>
+      <stop offset="1" stop-color="#0f0f0f"/>
+    </linearGradient>
+    <linearGradient id="logo-fruit" x1="52" y1="54" x2="108" y2="136" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd45a"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="144" height="144" rx="30" fill="url(#logo-bg)"/>
+  <path d="M74 49c-8-13-21-18-36-16 11 6 18 14 22 24-12-5-25-6-38-1 15 4 26 11 34 21-8 1-15 4-21 8 15 0 28 5 39 13h12c11-8 24-13 39-13-6-4-13-7-21-8 8-10 19-17 34-21-13-5-26-4-38 1 4-10 11-18 22-24-15-2-28 3-36 16-1-13-3-23-6-31-3 8-5 18-6 31z" fill="#22c55e"/>
+  <path d="M80 50c-27 0-48 24-48 55 0 26 20 43 48 43s48-17 48-43c0-31-21-55-48-55z" fill="url(#logo-fruit)"/>
+  <path d="M47 84c16 15 35 28 58 38M56 64c17 18 38 33 61 45M35 108c13 11 29 21 47 27M113 84c-16 15-35 28-58 38M104 64c-17 18-38 33-61 45M125 108c-13 11-29 21-47 27" fill="none" stroke="#7c3f08" stroke-opacity=".2" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="80" cy="101" r="26" fill="#121212"/>
+  <circle cx="80" cy="101" r="17" fill="none" stroke="#f8fafc" stroke-opacity=".18" stroke-width="4"/>
+  <circle cx="80" cy="101" r="5.5" fill="#f8fafc"/>
+  <path d="M89 82v27c0 7-6 12-14 12-6 0-11-4-11-9s5-9 11-9c3 0 5 1 7 2V77l7-3v8z" fill="#22c55e"/>
+  <path d="M89 74l19-6v9l-19 6z" fill="#22c55e"/>
+
+  <text x="184" y="82" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="48" font-weight="800" letter-spacing="0">HBL Player</text>
+  <text x="186" y="118" fill="#94a3b8" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="600" letter-spacing="0">Pineapple music, clean and bright.</text>
+</svg>
